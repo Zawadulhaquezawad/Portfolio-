@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Md Zawadul Haque Zawad – UI/UX Designer crafting seamless digital experiences with 3+ years of expertise." />
+  <meta name="keywords" content="UI/UX Designer, Zawad, Portfolio, Figma, Mobile App Design, Web Design" />
+  <meta name="author" content="Md Zawadul Haque Zawad" />
+  <title>Zawad — UI/UX Designer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════ CURSOR ═══ -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ═══════════════════════════════════════════ NAV ═══ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">[</span>Zawad<span class="logo-bracket">]</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <a href="#contact" class="btn-hire">Hire Me</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════ HERO ═══ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-orb orb-3"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-text" data-reveal>
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for freelance work
+        </div>
+
+        <h1 class="hero-title">
+          <span class="title-line">Md Zawadul</span>
+          <span class="title-line accent-line">Haque <em>Zawad</em></span>
+        </h1>
+
+        <p class="hero-tagline">UI/UX Designer crafting seamless digital experiences.</p>
+
+        <p class="hero-bio">
+          With 3+ years of experience designing for web, mobile apps, dashboards, and branding —
+          I blend user-centered thinking with clean, bold interfaces that actually work.
+        </p>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">3+</span>
+            <span class="stat-label">Years Exp.</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">40+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">15+</span>
+            <span class="stat-label">Clients</span>
+          </div>
+        </div>
+
+        <div class="hero-cta">
+          <a href="#portfolio" class="btn btn-primary">
+            <span>View Portfolio</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <span>Contact Me</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-reveal-delay>
+        <div class="profile-frame">
+          <div class="profile-ring ring-1"></div>
+          <div class="profile-ring ring-2"></div>
+          <div class="profile-img-wrap">
+            <div class="profile-placeholder">
+              <i class="fas fa-user"></i>
+              <span>Zawad</span>
+            </div>
+          </div>
+          <div class="floating-tag tag-1">
+            <i class="fas fa-palette"></i> Figma Expert
+          </div>
+          <div class="floating-tag tag-2">
+            <i class="fas fa-mobile-alt"></i> Mobile UI
+          </div>
+          <div class="floating-tag tag-3">
+            <i class="fas fa-star"></i> 5.0 Rating
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ ABOUT ═══ -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-label">/ About Me</div>
+      <div class="about-grid">
+        <div class="about-left" data-reveal>
+          <h2 class="section-title">Designing with purpose, <em>crafting with passion</em></h2>
+          <p class="about-bio">
+            I'm a UI/UX Designer with a strong eye for detail and a passion for building products that feel intuitive and look exceptional. From early wireframes to polished final designs, I work at the intersection of function and aesthetics.
+          </p>
+          <p class="about-bio">
+            My experience spans websites, landing pages, mobile applications, dashboards, and branding — giving me a holistic view of how design shapes user behavior and business outcomes.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              User-centered design methodology
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              Cross-platform design expertise
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              Strong collaboration with developers
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              Data-driven design decisions
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary mt-6">
+            <span>Let's Talk</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="about-right" data-reveal>
+          <div class="education-card">
+            <h3 class="edu-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+            <div class="edu-item">
+              <div class="edu-year">2023 – 2027 (Expected)</div>
+              <div class="edu-degree">BSc in Computer Science & Engineering</div>
+              <div class="edu-school">Premier University, Chattogram</div>
+            </div>
+            <div class="edu-divider"></div>
+            <div class="edu-item">
+              <div class="edu-year">2020 – 2022</div>
+              <div class="edu-degree">Higher Secondary Certificate (HSC)</div>
+              <div class="edu-school">Chattogram Cantonment Public College</div>
+            </div>
+          </div>
+
+          <div class="tools-card">
+            <h3 class="edu-title"><i class="fas fa-tools"></i> Primary Tools</h3>
+            <div class="tools-grid">
+              <div class="tool-pill"><i class="fas fa-vector-square"></i> Figma</div>
+              <div class="tool-pill"><i class="fas fa-pencil-ruler"></i> Wireframing</div>
+              <div class="tool-pill"><i class="fas fa-layer-group"></i> Prototyping</div>
+              <div class="tool-pill"><i class="fas fa-sitemap"></i> Sitemaps</div>
+              <div class="tool-pill"><i class="fas fa-object-group"></i> UI Systems</div>
+              <div class="tool-pill"><i class="fas fa-pen-nib"></i> UI Graphics</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ EXPERIENCE ═══ -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-label">/ Experience</div>
+      <h2 class="section-title centered">My Professional <em>Journey</em></h2>
+
+      <div class="timeline" data-reveal>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Jan 2022 – Jan 2023</div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">UI/UX Designer</h3>
+                <div class="timeline-company">
+                  <i class="fas fa-building"></i> Two Barrels
+                </div>
+              </div>
+              <span class="timeline-badge">Full-time</span>
+            </div>
+            <ul class="timeline-duties">
+              <li>Worked with design language systems and maintained UI consistency across products</li>
+              <li>Created wireframes, storyboards, user flows, and sitemaps for complex web platforms</li>
+              <li>Collaborated with engineering and product teams to communicate interaction and design ideas</li>
+              <li>Conducted user research and usability testing to inform design iterations</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Figma</span>
+              <span>Design Systems</span>
+              <span>Wireframing</span>
+              <span>User Flows</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item timeline-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2021 – Present</div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Freelance UI/UX Designer</h3>
+                <div class="timeline-company">
+                  <i class="fas fa-laptop-house"></i> Independent
+                </div>
+              </div>
+              <span class="timeline-badge freelance">Freelance</span>
+            </div>
+            <ul class="timeline-duties">
+              <li>Designed mobile apps, dashboards, and web interfaces for clients across multiple industries</li>
+              <li>Delivered end-to-end design projects from discovery to final handoff</li>
+              <li>Built and maintained long-term client relationships with 5-star satisfaction</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Mobile Design</span>
+              <span>Dashboard UI</span>
+              <span>Branding</span>
+              <span>Consulting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ SKILLS ═══ -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-label">/ Skills</div>
+      <h2 class="section-title centered">What I Bring to the <em>Table</em></h2>
+
+      <div class="skills-grid" data-reveal>
+        <div class="skills-category">
+          <div class="skills-cat-header">
+            <i class="fas fa-pen-ruler"></i>
+            <h3>UI/UX & Design</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar">
+              <div class="skill-info"><span>UX Research & Strategy</span><span>92%</span></div>
+              <div class="bar-track"><div class="bar-fill" data-width="92"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-info"><span>User Interface Design</span><span>95%</span></div>
+              <div class="bar-track"><div class="bar-fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-info"><span>UI/UX Prototyping</span><span>88%</span></div>
+              <div class="bar-track"><div class="bar-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-info"><span>User Experience Design</span><span>90%</span></div>
+              <div class="bar-track"><div class="bar-fill" data-width="90"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-category">
+          <div class="skills-cat-header">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Platforms</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar">
+              <div class="skill-info"><span>Mobile App Design</span><span>93%</span></div>
+              <div class="bar-track"><div class="bar-fill" data-width="93"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-info"><span>Web UI Design</span><span>91%</span></div>
+              <div class="bar-track"><div class="bar-fill" data-width="91"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-info"><span>Dashboard Design</span><span>87%</span></div>
+              <div class="bar-track"><div class="bar-fill" data-width="87"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-info"><span>Application Design</span><span>89%</span></div>
+              <div class="bar-track"><div class="bar-fill" data-width="89"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-category">
+          <div class="skills-cat-header">
+            <i class="fas fa-tools"></i>
+            <h3>Tools & Methods</h3>
+          </div>
+          <div class="skill-pills-wrap">
+            <span class="skill-pill"><i class="fas fa-vector-square"></i> Figma</span>
+            <span class="skill-pill"><i class="fas fa-drafting-compass"></i> Wireframing</span>
+            <span class="skill-pill"><i class="fas fa-shapes"></i> UI Graphics</span>
+            <span class="skill-pill"><i class="fas fa-sitemap"></i> Sitemaps</span>
+            <span class="skill-pill"><i class="fas fa-route"></i> User Flows</span>
+            <span class="skill-pill"><i class="fas fa-layer-group"></i> Design Systems</span>
+            <span class="skill-pill"><i class="fas fa-sticky-note"></i> Doodle</span>
+            <span class="skill-pill"><i class="fas fa-film"></i> Storyboarding</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ SERVICES ═══ -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-label">/ Services</div>
+      <h2 class="section-title centered">How I Can <em>Help You</em></h2>
+
+      <div class="services-grid" data-reveal>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-pen-ruler"></i>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>User-centered design for mobile apps, web apps, and dashboards — from research to pixel-perfect delivery.</p>
+          <ul class="service-list">
+            <li>User Research & Personas</li>
+            <li>Wireframes & Prototypes</li>
+            <li>Visual Design & Handoff</li>
+          </ul>
+          <div class="service-arrow"><i class="fas fa-arrow-up-right"></i></div>
+        </div>
+
+        <div class="service-card featured">
+          <div class="featured-badge">Most Popular</div>
+          <div class="service-icon">
+            <i class="fas fa-globe"></i>
+          </div>
+          <h3>Web Design</h3>
+          <p>Modern, responsive, and conversion-focused web interfaces that look stunning across every device.</p>
+          <ul class="service-list">
+            <li>Landing Page Design</li>
+            <li>Responsive Layouts</li>
+            <li>Brand-aligned Visuals</li>
+          </ul>
+          <div class="service-arrow"><i class="fas fa-arrow-up-right"></i></div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+          <h3>UI/UX Consulting</h3>
+          <p>Expert guidance on usability, design systems, and product experience to elevate your existing product.</p>
+          <ul class="service-list">
+            <li>UX Audit & Review</li>
+            <li>Design System Strategy</li>
+            <li>Product Experience Review</li>
+          </ul>
+          <div class="service-arrow"><i class="fas fa-arrow-up-right"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ PORTFOLIO ═══ -->
+  <section class="section portfolio" id="portfolio">
+    <div class="container">
+      <div class="section-label">/ Portfolio</div>
+      <h2 class="section-title centered">Selected <em>Projects</em></h2>
+
+      <div class="portfolio-grid" data-reveal>
+        <div class="project-card large">
+          <div class="project-img p-img-1">
+            <div class="project-overlay">
+              <a href="#" class="btn btn-outline btn-sm">View Case Study <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Mobile App</span>
+            <h3>E-Commerce App</h3>
+            <p>Complete UI/UX design focused on usability and conversion — from onboarding to checkout flow.</p>
+            <div class="project-meta">
+              <span><i class="fas fa-clock"></i> 2023</span>
+              <span><i class="fas fa-tag"></i> Figma, Mobile UI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img p-img-2">
+            <div class="project-overlay">
+              <a href="#" class="btn btn-outline btn-sm">View Case Study <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Healthcare</span>
+            <h3>Medical Booking App</h3>
+            <p>User-friendly healthcare booking experience with accessible and clean UI patterns.</p>
+            <div class="project-meta">
+              <span><i class="fas fa-clock"></i> 2022</span>
+              <span><i class="fas fa-tag"></i> UX Research, Figma</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img p-img-3">
+            <div class="project-overlay">
+              <a href="#" class="btn btn-outline btn-sm">View Case Study <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Dashboard</span>
+            <h3>Modern Dashboard</h3>
+            <p>Clean, data-driven dashboard interface with a focus on readability and visual hierarchy.</p>
+            <div class="project-meta">
+              <span><i class="fas fa-clock"></i> 2023</span>
+              <span><i class="fas fa-tag"></i> Dashboard, Data Viz</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ CONTACT ═══ -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-left" data-reveal>
+          <div class="section-label">/ Contact</div>
+          <h2 class="section-title">Let's build something <em>great together.</em></h2>
+          <p class="contact-sub">Have a project in mind? I'm open to freelance work, full-time opportunities, and design collaborations.</p>
+
+          <div class="contact-links">
+            <a href="https://linkedin.com/in/zawad" target="_blank" class="contact-link">
+              <div class="contact-link-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div>
+                <div class="contact-link-label">LinkedIn</div>
+                <div class="contact-link-val">linkedin.com/in/zawad</div>
+              </div>
+            </a>
+            <a href="mailto:zawad@email.com" class="contact-link">
+              <div class="contact-link-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <div class="contact-link-label">Email</div>
+                <div class="contact-link-val">zawad@email.com</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-right" data-reveal>
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Inquiry" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <span class="logo-bracket">[</span>Zawad<span class="logo-bracket">]</span>
+          </a>
+          <p>UI/UX Designer crafting seamless digital experiences.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-social">
+          <a href="https://linkedin.com/in/zawad" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+          <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Md Zawadul Haque Zawad. Crafted with ❤️ and Figma.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
